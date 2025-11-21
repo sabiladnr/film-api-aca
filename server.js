@@ -1,15 +1,14 @@
 require('dotenv').config();
-constexpress=require('express');
-constcors=require('cors');
-constdb =require('./db.js');//Menggunakanmodulpgbaru
-constbcrypt=require('bcryptjs');
-constjwt=require('jsonwebtoken');
-const{authenticateToken,authorizeRole}=
-    require('./middleware/auth.js');
+const express=require('express');
+const cors=require('cors');
+const db =require('./db.js');//Menggunakanmodulpgbaru
+const bcrypt=require('bcryptjs');
+const jwt=require('jsonwebtoken');
+const {authenticateToken,authorizeRole}= require('./middleware/auth.js');
 
-    constapp=express();
-    constPORT=process.env.PORT||3300;
-    constJWT_SECRET=process.env.JWT_SECRET;
+    const app = express();
+    const PORT = process.env.PORT||3300;
+    const JWT_SECRET = process.env.JWT_SECRET;
 
 
 //===MIDDLEWARE===
